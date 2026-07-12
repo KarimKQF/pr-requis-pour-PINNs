@@ -1,0 +1,31 @@
+source_policy:
+  preferred_domains:
+    - arxiv.org
+    - hal.science
+    - zenodo.org
+    - numdam.org
+    - github.com
+    - docs.pytorch.org
+    - numpy.org
+    - scipy.org
+    - matplotlib.org
+    - pandas.pydata.org
+    - jax.readthedocs.io
+  preferred_source_types:
+    - university
+    - research_lab
+    - official_author_page
+    - scientific_publisher
+    - institutional_archive
+    - official_documentation
+    - official_code_repository
+  avoid_as_primary:
+    - anonymous_blog
+    - pdf_aggregator
+    - unofficial_mirror
+    - automated_summary
+  verification:
+    require_official_landing_page: true
+    direct_pdf_is_not_license_evidence: true
+    unknown_license_defaults_to_no_redistribution: true
+

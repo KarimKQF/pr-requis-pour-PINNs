@@ -1,0 +1,24 @@
+download:
+  user_agent: "PINNsPrerequisitesLibrary/0.1 (+https://github.com/KarimKQF/pr-requis-pour-PINNs)"
+  timeout_seconds: 30
+  retries: 2
+  retry_backoff_seconds: 2
+  maximum_file_size_mb: 100
+  minimum_delay_seconds: 0.5
+  allow_redirects: true
+  destination_root: local_library
+  require_open_access: true
+  reject_unclear_license: true
+  atomic_suffix: .part
+  accepted_mime_types:
+    - application/pdf
+    - application/zip
+    - application/x-zip-compressed
+    - application/octet-stream
+    - text/plain
+    - text/markdown
+git:
+  tracked_resource_max_mb: 20
+  ignored_local_roots: [local_library, downloads, .cache]
+  forbidden_patterns: ["*.token", "*.cookie", ".env", ".env.*", "*.part", "*.tmp"]
+

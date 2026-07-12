@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Si ce catalogue vous est utile, citez le dépôt et consultez les références originales qu’il indexe."
+title: "Prérequis pour les Physics-Informed Neural Networks"
+type: software
+authors:
+  - family-names: KHODJERANE
+    given-names: Karim
+repository-code: "https://github.com/KarimKQF/pr-requis-pour-PINNs"
+url: "https://github.com/KarimKQF/pr-requis-pour-PINNs"
+version: 0.1.0
+date-released: 2026-07-12
+license: MIT
+abstract: >-
+  Catalogue technique personnel de ressources, scripts de vérification et parcours
+  d’apprentissage pour les prérequis mathématiques, numériques et informatiques des PINNs.
+

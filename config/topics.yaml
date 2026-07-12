@@ -1,0 +1,50 @@
+topics:
+  mathematiques:
+    label: Fondations mathématiques
+    resource_dir: resources/01_mathematiques
+    subtopics: [calcul_differentiel, taylor, calcul_vectoriel, inegalites, gronwall, calcul_variationnel]
+  edo:
+    label: Équations différentielles ordinaires
+    resource_dir: resources/02_edo
+    subtopics: [cauchy, existence_unicite, euler, runge_kutta, stabilite, raideur, adaptativite]
+  edp:
+    label: Équations aux dérivées partielles
+    resource_dir: resources/03_edp
+    subtopics: [classification, formulations_faibles, energie, poisson, chaleur, advection, ondes, burgers]
+  analyse_fonctionnelle:
+    label: Analyse fonctionnelle
+    resource_dir: resources/04_analyse_fonctionnelle
+    subtopics: [banach, hilbert, dualite, distributions, sobolev, trace, poincare, lax_milgram, cea, compacite, semi_groupes]
+  analyse_numerique:
+    label: Analyse numérique
+    resource_dir: resources/05_analyse_numerique
+    subtopics: [differences_finies, volumes_finis, elements_finis, spectral, von_neumann, cfl, convergence]
+  lois_conservation:
+    label: Lois de conservation
+    resource_dir: resources/06_lois_conservation
+    subtopics: [caracteristiques, riemann, rankine_hugoniot, entropie, godunov, tvd, burgers]
+  chaleur_advection_burgers:
+    label: Chaleur, advection et Burgers
+    resource_dir: resources/07_chaleur_advection_burgers
+    subtopics: [chaleur, advection, advection_diffusion, burgers_visqueuse, burgers_inviscide]
+  pinns:
+    label: Physics-Informed Neural Networks
+    resource_dir: resources/08_pinns
+    subtopics: [fondamentaux, autograd, collocation, optimisation, convergence, residu_erreur, gradients, temps_long, weak_pinns]
+  scientific_machine_learning:
+    label: Scientific machine learning
+    resource_dir: resources/09_scientific_machine_learning
+    subtopics: [deeponet, fno, neural_operators, hybrides, inverse, bayesien]
+  saint_venant_flood:
+    label: Saint-Venant et inondations
+    resource_dir: resources/10_saint_venant_flood
+    subtopics: [shallow_water, well_balanced, wet_dry, pluie_infiltration, manning, flood, assimilation, dem]
+  statistiques:
+    label: Statistiques et reproductibilité
+    resource_dir: resources/11_statistiques
+    subtopics: [plan_experimental, multiseeds, bootstrap, intervalles, tests_apparies, effets, multiplicite, modeles_mixtes]
+  programmation:
+    label: Programmation scientifique
+    resource_dir: resources/12_programmation
+    subtopics: [numpy, scipy, matplotlib, pandas, pytorch, jax, tests, yaml, git, profiling, precision]
+

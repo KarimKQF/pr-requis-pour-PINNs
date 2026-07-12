@@ -13,9 +13,9 @@
 
 - URL : https://github.com/KarimKQF/pr-requis-pour-PINNs
 - Branche : `main`
-- Dernier commit : `c729419`
-- État du push : aucun upstream configuré au moment du rapport
-- État de travail : `?? catalog/download_report.md`
+- Dernier commit : `2c53ef2`
+- État du push : upstream `origin/main`, divergence locale/distante `0	0`
+- État de travail : `propre`
 
 ## Ressources
 
@@ -33,7 +33,7 @@
 
 ## Stockage
 
-- Taille du dossier : 1698.67 Mio
+- Taille du dossier : 1698.68 Mio
 - Bibliothèque locale : 1696.81 Mio
 - Fichiers suivis par Git : 1.13 Mio
 - Fichiers les plus volumineux :

@@ -22,12 +22,28 @@ def add_groups(groups: list[tuple[str, list[str]]], resources: list[dict], field
 def main() -> int:
     resources = load_resources()
     groups: list[tuple[str, list[str]]] = []
+    reviewed_shared_landings: list[tuple[str, list[str]]] = []
     add_groups(groups, resources, "sha256")
     add_groups(groups, resources, "doi")
     add_groups(groups, resources, "arxiv_id")
-    add_groups(groups, resources, "url_landing_page", canonical_url)
     add_groups(groups, resources, "url_direct_download", canonical_url)
     add_groups(groups, resources, "title", normalize_text)
+
+    landing_index: dict[str, list[dict]] = defaultdict(list)
+    for resource in resources:
+        landing = canonical_url(resource.get("url_landing_page", ""))
+        if landing:
+            landing_index[landing].append(resource)
+    for landing, candidates in landing_index.items():
+        if len(candidates) < 2:
+            continue
+        direct_urls = {canonical_url(item.get("url_direct_download", "")) for item in candidates if item.get("url_direct_download")}
+        titles = {normalize_text(item.get("title", "")) for item in candidates}
+        ids = [item["resource_id"] for item in candidates]
+        if len(direct_urls) <= 1 or len(titles) <= 1:
+            groups.append((f"même url_landing_page: {landing}", ids))
+        else:
+            reviewed_shared_landings.append((landing, ids))
 
     for index, left in enumerate(resources):
         left_title = normalize_text(left.get("title", ""))
@@ -53,6 +69,12 @@ def main() -> int:
         lines.extend([f"## Groupe {number}", "", f"- Motif : {reason}", f"- Entrées : {', '.join(f'`{item}`' for item in ids)}", "- Décision : à confirmer; conserver une entrée principale et relier les alternatives.", ""])
     if not unique:
         lines.append("Aucun doublon potentiel détecté.")
+    lines.extend(["", "## Pages de collection partagées — vérifiées comme ressources distinctes", ""])
+    if reviewed_shared_landings:
+        for landing, ids in reviewed_shared_landings:
+            lines.append(f"- `{landing}` : {', '.join(f'`{item}`' for item in ids)} — titres et téléchargements directs distincts.")
+    else:
+        lines.append("Aucune.")
     atomic_write_text(CATALOG_DIR / "duplicates.md", "\n".join(lines) + "\n")
     print(f"Detected {len(unique)} possible duplicate groups")
     return 0
@@ -60,4 +82,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

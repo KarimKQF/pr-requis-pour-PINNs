@@ -54,6 +54,8 @@ CATALOG_FIELDS = [
     "arxiv_id",
     "sections_priority",
     "alternate_urls",
+    "local_download_allowed",
+    "local_download_basis",
 ]
 
 REQUIRED_FIELDS = CATALOG_FIELDS[:34]
@@ -66,6 +68,7 @@ BOOL_FIELDS = {
     "has_exercises",
     "has_solutions",
     "has_code",
+    "local_download_allowed",
 }
 INTEGER_FIELDS = {"year", "file_size_bytes", "page_count", "quality_score", "relevance_score"}
 PRIORITIES = {"essential", "high", "medium", "optional"}
@@ -186,4 +189,3 @@ def markdown_escape(value: Any) -> str:
 
 def count_by(resources: Iterable[dict[str, Any]], field: str, value: Any) -> int:
     return sum(1 for resource in resources if resource.get(field) == value)
-

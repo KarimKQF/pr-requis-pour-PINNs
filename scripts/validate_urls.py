@@ -17,22 +17,42 @@ USER_AGENT = "PINNsPrerequisitesLibrary/0.1 (+https://github.com/KarimKQF/pr-req
 
 
 def check_url(url: str, timeout: float = 20.0) -> dict[str, Any]:
-    result: dict[str, Any] = {"url": url, "ok": False, "status_code": None, "final_url": "", "error": ""}
+    result: dict[str, Any] = {
+        "url": url,
+        "ok": False,
+        "status_code": None,
+        "final_url": "",
+        "error": "",
+        "classification": "invalid",
+    }
     if not url.startswith(("http://", "https://")):
         result["error"] = "unsupported or empty URL"
         return result
     headers = {"User-Agent": USER_AGENT, "Accept": "text/html,application/pdf;q=0.9,*/*;q=0.5"}
     try:
         response = requests.get(url, headers=headers, timeout=timeout, allow_redirects=True, stream=True)
+        status = response.status_code
+        if 200 <= status < 400:
+            classification = "valid"
+        elif status in {401, 403, 429}:
+            classification = "restricted_or_rate_limited"
+        elif status in {404, 410}:
+            classification = "broken"
+        elif 400 <= status < 500:
+            classification = "client_error"
+        else:
+            classification = "server_error"
         result.update(
             status_code=response.status_code,
             final_url=response.url,
             content_type=response.headers.get("Content-Type", "").split(";")[0],
             ok=200 <= response.status_code < 400,
+            classification=classification,
         )
         response.close()
     except requests.RequestException as exc:
         result["error"] = f"{type(exc).__name__}: {exc}"
+        result["classification"] = "network_error"
     return result
 
 
@@ -69,26 +89,28 @@ def main() -> int:
     results.sort(key=lambda item: (item["resource_id"], item["field"]))
     atomic_write_text(CATALOG_DIR / "broken_links.json", json.dumps(results, ensure_ascii=False, indent=2) + "\n")
     failures = [item for item in results if not item["ok"]]
+    broken = [item for item in failures if item["classification"] in {"broken", "client_error", "invalid"}]
+    restricted = [item for item in failures if item["classification"] == "restricted_or_rate_limited"]
     lines = [
         "# Validation des liens",
         "",
-        f"Contrôle du {date.today().isoformat()} — {len(results)} URL testées, {len(failures)} à revoir.",
+        f"Contrôle du {date.today().isoformat()} — {len(results)} URL testées, {len(broken)} cassées, "
+        f"{len(restricted)} accessibles mais restreintes aux requêtes automatisées, {len(failures) - len(broken) - len(restricted)} erreurs réseau/serveur.",
         "",
-        "| Ressource | Champ | HTTP | URL | Erreur |",
-        "|---|---|---:|---|---|",
+        "| Ressource | Champ | Classe | HTTP | URL | Erreur |",
+        "|---|---|---|---:|---|---|",
     ]
     lines.extend(
-        f"| {markdown_escape(item['resource_id'])} | {item['field']} | {item.get('status_code') or '-'} | "
+        f"| {markdown_escape(item['resource_id'])} | {item['field']} | {item['classification']} | {item.get('status_code') or '-'} | "
         f"[{markdown_escape(item['url'])}]({item['url']}) | {markdown_escape(item.get('error'))} |"
         for item in failures
     )
     if not failures:
-        lines.append("| — | — | — | Aucun échec détecté | — |")
+        lines.append("| — | — | — | — | Aucun échec détecté | — |")
     atomic_write_text(CATALOG_DIR / "broken_links.md", "\n".join(lines) + "\n")
-    print(f"Checked {len(results)} URLs: {len(failures)} need review")
-    return 1 if failures else 0
+    print(f"Checked {len(results)} URLs: {len(broken)} broken, {len(restricted)} restricted, {len(failures)} total alerts")
+    return 1 if broken or any(item["classification"] in {"network_error", "server_error"} for item in failures) else 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

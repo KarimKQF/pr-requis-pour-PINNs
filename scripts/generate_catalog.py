@@ -13,6 +13,8 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
+import yaml
+
 from library_common import (
     CATALOG_CSV,
     CATALOG_DIR,
@@ -37,6 +39,13 @@ def csv_value(value: Any) -> str | int:
     return "" if value is None else value
 
 
+def bib_escape(value: Any) -> str:
+    text = str(value).replace("{", "").replace("}", "")
+    for character in ("&", "%", "#"):
+        text = text.replace(character, "\\" + character)
+    return text
+
+
 def render_bibtex(resources: list[dict[str, Any]]) -> str:
     entries: list[str] = []
     used: Counter[str] = Counter()
@@ -58,12 +67,32 @@ def render_bibtex(resources: list[dict[str, Any]]) -> str:
         if resource.get("doi"):
             fields["doi"] = resource["doi"]
         body = ",\n".join(
-            f"  {name} = {{{str(value).replace('{', '').replace('}', '')}}}"
+            f"  {name} = {{{bib_escape(value)}}}"
             for name, value in fields.items()
             if value not in (None, "", [])
         )
         entries.append(f"@{entry_type}{{{key},\n{body}\n}}")
     return "\n\n".join(entries) + ("\n" if entries else "")
+
+
+def apply_priority_selection(resources: list[dict[str, Any]]) -> None:
+    selection_path = ROOT / "config" / "priority_selection.yaml"
+    if not selection_path.exists():
+        return
+    selection = yaml.safe_load(selection_path.read_text(encoding="utf-8")) or {}
+    fallback = (selection.get("policy") or {}).get("unlisted_priority", "optional")
+    assignments: dict[str, str] = {}
+    for priority in ("essential", "high", "medium"):
+        for resource_id in selection.get(priority, []):
+            if resource_id in assignments:
+                raise ValueError(f"Resource appears in multiple priority groups: {resource_id}")
+            assignments[resource_id] = priority
+    known = {resource["resource_id"] for resource in resources}
+    missing = sorted(set(assignments) - known)
+    if missing:
+        raise ValueError(f"Priority selection references missing resources: {', '.join(missing)}")
+    for resource in resources:
+        resource["priority"] = assignments.get(resource["resource_id"], fallback)
 
 
 def update_readme_stats(resources: list[dict[str, Any]], broken_count: int) -> None:
@@ -99,27 +128,47 @@ def render_report(resources: list[dict[str, Any]], broken_count: int) -> str:
     repo_size = directory_size(ROOT)
     local_size = directory_size(ROOT / "local_library")
     tracked = command_output(["git", "ls-files"]).splitlines()
+    pending = command_output(["git", "ls-files", "--others", "--exclude-standard"]).splitlines()
+    tracked = sorted(set(tracked + pending))
     tracked_size = sum((ROOT / path).stat().st_size for path in tracked if (ROOT / path).is_file())
     largest = sorted((item for item in ROOT.rglob("*") if item.is_file()), key=lambda p: p.stat().st_size, reverse=True)[:10]
     priorities = sorted(resources, key=lambda r: (PRIORITY_ORDER.get(r["priority"], 9), -(r["relevance_score"] or 0), r["title"]))[:20]
+    external_path = ROOT / "external_repositories" / "repositories.json"
+    try:
+        external_count = len(json.loads(external_path.read_text(encoding="utf-8")))
+    except (OSError, json.JSONDecodeError, TypeError):
+        external_count = 0
+    test_path = CATALOG_DIR / "test_results.json"
+    try:
+        test_results = json.loads(test_path.read_text(encoding="utf-8"))
+        test_summary = test_results.get("summary", "non renseigné")
+    except (OSError, json.JSONDecodeError, TypeError):
+        test_summary = "non exécutés ou non enregistrés"
+    upstream = command_output(["git", "rev-parse", "--abbrev-ref", "--symbolic-full-name", "@{u}"])
+    if upstream == "indisponible":
+        push_state = "aucun upstream configuré au moment du rapport"
+    else:
+        divergence = command_output(["git", "rev-list", "--left-right", "--count", f"HEAD...{upstream}"])
+        push_state = f"upstream `{upstream}`, divergence locale/distante `{divergence}`"
     lines = [
         "# Rapport de construction et de téléchargement",
         "",
         "## Environnement",
         "",
         f"- OS : {platform.platform()}",
-        f"- Bureau : `{Path.home() / 'Desktop'}`",
+        "- Bureau : `%USERPROFILE%/Desktop` (résolu dynamiquement lors de la construction)",
         f"- Git : {command_output(['git', '--version'])}",
         f"- Python : {platform.python_version()}",
         f"- GitHub CLI : {command_output(['gh', '--version']).splitlines()[0]}",
-        f"- Dépôt : `{ROOT}`",
+        "- Dépôt : `%USERPROFILE%/Desktop/pr-requis-pour-PINNs`",
         "",
         "## GitHub",
         "",
         "- URL : https://github.com/KarimKQF/pr-requis-pour-PINNs",
         f"- Branche : `{command_output(['git', 'branch', '--show-current'])}`",
         f"- Dernier commit : `{command_output(['git', 'rev-parse', '--short', 'HEAD'])}`",
-        f"- État : `{command_output(['git', 'status', '--short']) or 'propre'}`",
+        f"- État du push : {push_state}",
+        f"- État de travail : `{command_output(['git', 'status', '--short']) or 'propre'}`",
         "",
         "## Ressources",
         "",
@@ -131,7 +180,7 @@ def render_report(resources: list[dict[str, Any]], broken_count: int) -> str:
         f"- Cours/notes : {types['course'] + types['lecture_notes']}",
         f"- Articles : {types['article']}",
         f"- Ressources avec preuves : {sum(bool(r['has_proofs']) for r in resources)}",
-        f"- Dépôts de code : {types['code_repository']}",
+        f"- Dépôts de code : {external_count}",
         f"- Vidéos : {types['video']}",
         f"- Ressources essentielles : {sum(r['priority'] == 'essential' for r in resources)}",
         "",
@@ -148,7 +197,7 @@ def render_report(resources: list[dict[str, Any]], broken_count: int) -> str:
         f"- Liens cassés : {broken_count}",
         f"- Doublons marqués : {sum(r['status'] == 'duplicate' for r in resources)}",
         f"- Licences incertaines : {sum(r['license_status'] == 'unclear' for r in resources)}",
-        "- Résultats des tests : voir la dernière exécution de `python -m pytest`.",
+        f"- Résultats des tests : {test_summary}.",
         f"- Vérification manuelle requise : {sum(r['status'] in {'partially_verified', 'license_unclear'} for r in resources)} ressources.",
         "",
         "## Priorités — 20 premières ressources",
@@ -168,6 +217,7 @@ def render_report(resources: list[dict[str, Any]], broken_count: int) -> str:
 
 def main() -> int:
     resources = [normalize_resource(resource) for resource in load_resources()]
+    apply_priority_selection(resources)
     seen: set[str] = set()
     for resource in resources:
         resource_id = resource["resource_id"]
@@ -191,7 +241,11 @@ def main() -> int:
     broken_count = 0
     if broken_path.exists():
         try:
-            broken_count = sum(1 for item in json.loads(broken_path.read_text(encoding="utf-8")) if not item.get("ok"))
+            broken_count = sum(
+                1
+                for item in json.loads(broken_path.read_text(encoding="utf-8"))
+                if item.get("classification") in {"broken", "client_error", "invalid"}
+            )
         except (json.JSONDecodeError, TypeError):
             broken_count = 0
     update_readme_stats(resources, broken_count)
@@ -202,4 +256,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

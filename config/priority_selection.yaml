@@ -1,0 +1,68 @@
+policy:
+  description: >-
+    Sélection pédagogique courte couvrant le socle EDP, numérique, PINNs,
+    résidu-erreur, gradients, temps long et Saint-Venant.
+  unlisted_priority: optional
+essential:
+  - math_pde_012
+  - math_pde_018
+  - math_pde_019
+  - math_pde_025
+  - pinns_sciml_001
+  - pinns_sciml_009
+  - pinns_sciml_010
+  - pinns_sciml_011
+  - pinns_sciml_015
+  - svf_audusse_hydrostatic_2004
+high:
+  - math_pde_003
+  - math_pde_005
+  - math_pde_010
+  - math_pde_017
+  - math_pde_028
+  - pinns_sciml_003
+  - pinns_sciml_012
+  - pinns_sciml_013
+  - pinns_sciml_016
+  - pinns_sciml_017
+  - pinns_sciml_019
+  - pinns_sciml_027
+  - pinns_sciml_030
+  - svf_riemann_book_2020
+  - svf_swashes_2024
+  - svf_fullswof_2017
+  - stat_pineau_repro_2021
+  - stat_bouthillier_variance_2021
+  - stat_demsar_tests_2006
+  - prog_pytorch_repro_2025
+medium:
+  - math_pde_001
+  - math_pde_004
+  - math_pde_007
+  - math_pde_008
+  - math_pde_013
+  - math_pde_014
+  - math_pde_015
+  - math_pde_020
+  - math_pde_021
+  - math_pde_022
+  - math_pde_024
+  - math_pde_027
+  - pinns_sciml_002
+  - pinns_sciml_004
+  - pinns_sciml_005
+  - pinns_sciml_006
+  - pinns_sciml_008
+  - pinns_sciml_014
+  - pinns_sciml_020
+  - pinns_sciml_021
+  - svf_hecras_ref_2021
+  - svf_leiteritz_pinn_2021
+  - svf_annis_assimilation_2022
+  - svf_sen1floods11_2020
+  - svf_copdem_glo30_2022
+  - stat_lakens_effect_2013
+  - stat_lazic_pseudorep_2010
+  - prog_numpy_docs_2026
+  - prog_scipy_stats_2026
+  - prog_pytest_docs_2026

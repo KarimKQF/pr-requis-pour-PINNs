@@ -13,7 +13,13 @@ def main() -> int:
     root = ROOT / "local_library"
     lines: list[str] = []
     if root.exists():
-        for path in sorted(item for item in root.rglob("*") if item.is_file() and item.name != "README.md"):
+        for path in sorted(
+            item
+            for item in root.rglob("*")
+            if item.is_file()
+            and item.name != "README.md"
+            and "code_archives" not in item.relative_to(root).parts
+        ):
             digest = sha256_file(path)
             relative = relative_to_root(path)
             lines.append(f"{digest}  {relative}")
@@ -32,4 +38,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

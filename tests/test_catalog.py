@@ -1,5 +1,8 @@
 from __future__ import annotations
 
+import re
+from pathlib import Path
+
 from library_common import LEVELS, PRIORITIES, REQUIRED_FIELDS, STATUSES, load_resources
 
 
@@ -27,3 +30,11 @@ def test_catalog_has_balanced_core_topics() -> None:
     }
     assert required.issubset(topics)
 
+
+def test_bibtex_has_one_balanced_entry_per_resource() -> None:
+    resources = load_resources()
+    bibtex = (Path(__file__).parents[1] / "catalog" / "resources.bib").read_text(encoding="utf-8")
+    assert bibtex.count("\n@") + bibtex.startswith("@") == len(resources)
+    assert bibtex.count("{") == bibtex.count("}")
+    keys = re.findall(r"(?m)^@\w+\{([^,]+),$", bibtex)
+    assert len(keys) == len(set(keys)) == len(resources)

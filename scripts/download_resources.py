@@ -13,6 +13,7 @@ from urllib.parse import urlsplit
 
 import requests
 import yaml
+from pypdf import PdfReader
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
@@ -67,14 +68,35 @@ def destination_group(resource: dict[str, Any]) -> str:
     return "pdf"
 
 
+def unique_target(path: Path) -> Path:
+    """Return a non-existing v2/v3 path without silently overwriting a collision."""
+    if not path.exists():
+        return path
+    version = 2
+    while True:
+        candidate = path.with_name(f"{path.stem}_v{version}{path.suffix}")
+        if not candidate.exists():
+            return candidate
+        version += 1
+
+
+def pdf_page_count(path: Path) -> int | None:
+    if path.suffix.lower() != ".pdf":
+        return None
+    try:
+        return len(PdfReader(str(path)).pages)
+    except Exception:  # malformed metadata must not invalidate a legal download
+        return None
+
+
 def eligible(resource: dict[str, Any]) -> tuple[bool, str]:
     if not resource.get("open_access"):
         return False, "open_access is not true"
-    if str(resource.get("license_status", "")).lower() == "unclear":
-        return False, "license status is unclear"
+    if str(resource.get("license_status", "")).lower() == "unclear" and not resource.get("local_download_allowed"):
+        return False, "license status is unclear and local download permission is not established"
     if not resource.get("url_direct_download"):
         return False, "no direct download URL"
-    if resource.get("status") in {"failed", "duplicate", "license_unclear"}:
+    if resource.get("status") in {"failed", "duplicate"}:
         return False, f"catalog status is {resource.get('status')}"
     return True, "eligible"
 
@@ -128,16 +150,21 @@ def download_one(
         folder = destination_root / destination_group(resource)
         folder.mkdir(parents=True, exist_ok=True)
         target = folder / suggested_filename(resource, extension)
-        if target.exists():
+        if target.exists() and (
+            resource.get("local_path") == relative_to_root(target)
+            or (resource.get("sha256") and resource.get("sha256") == sha256_file(target))
+        ):
             current_hash = sha256_file(target)
             resource.update(
                 downloaded=True,
                 local_path=relative_to_root(target),
                 file_size_bytes=target.stat().st_size,
                 sha256=current_hash,
+                page_count=resource.get("page_count") or pdf_page_count(target),
                 date_downloaded=resource.get("date_downloaded") or date.today().isoformat(),
             )
             return True, f"EXISTS: {target.name}"
+        target = unique_target(target)
 
         part = target.with_suffix(target.suffix + ".part")
         size = 0
@@ -161,6 +188,7 @@ def download_one(
         local_path=relative_to_root(target),
         file_size_bytes=target.stat().st_size,
         sha256=digest,
+        page_count=resource.get("page_count") or pdf_page_count(target),
         date_downloaded=date.today().isoformat(),
     )
     return True, f"DOWNLOADED: {target.name} ({target.stat().st_size} bytes, sha256={digest})"
@@ -227,4 +255,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

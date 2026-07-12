@@ -1,0 +1,467 @@
+# Requêtes de découverte reproductibles
+
+- `"calcul differentiel" lecture notes open access university`
+- `"calcul differentiel" course exercises solutions site:edu`
+- `"calcul differentiel" notes de cours démonstration université`
+- `"calcul differentiel" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"calcul differentiel" official documentation tutorial`
+- `"taylor" lecture notes open access university`
+- `"taylor" course exercises solutions site:edu`
+- `"taylor" notes de cours démonstration université`
+- `"taylor" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"taylor" official documentation tutorial`
+- `"calcul vectoriel" lecture notes open access university`
+- `"calcul vectoriel" course exercises solutions site:edu`
+- `"calcul vectoriel" notes de cours démonstration université`
+- `"calcul vectoriel" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"calcul vectoriel" official documentation tutorial`
+- `"inegalites" lecture notes open access university`
+- `"inegalites" course exercises solutions site:edu`
+- `"inegalites" notes de cours démonstration université`
+- `"inegalites" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"inegalites" official documentation tutorial`
+- `"gronwall" lecture notes open access university`
+- `"gronwall" course exercises solutions site:edu`
+- `"gronwall" notes de cours démonstration université`
+- `"gronwall" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"gronwall" official documentation tutorial`
+- `"calcul variationnel" lecture notes open access university`
+- `"calcul variationnel" course exercises solutions site:edu`
+- `"calcul variationnel" notes de cours démonstration université`
+- `"calcul variationnel" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"calcul variationnel" official documentation tutorial`
+- `"cauchy" lecture notes open access university`
+- `"cauchy" course exercises solutions site:edu`
+- `"cauchy" notes de cours démonstration université`
+- `"cauchy" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"cauchy" official documentation tutorial`
+- `"existence unicite" lecture notes open access university`
+- `"existence unicite" course exercises solutions site:edu`
+- `"existence unicite" notes de cours démonstration université`
+- `"existence unicite" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"existence unicite" official documentation tutorial`
+- `"euler" lecture notes open access university`
+- `"euler" course exercises solutions site:edu`
+- `"euler" notes de cours démonstration université`
+- `"euler" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"euler" official documentation tutorial`
+- `"runge kutta" lecture notes open access university`
+- `"runge kutta" course exercises solutions site:edu`
+- `"runge kutta" notes de cours démonstration université`
+- `"runge kutta" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"runge kutta" official documentation tutorial`
+- `"stabilite" lecture notes open access university`
+- `"stabilite" course exercises solutions site:edu`
+- `"stabilite" notes de cours démonstration université`
+- `"stabilite" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"stabilite" official documentation tutorial`
+- `"raideur" lecture notes open access university`
+- `"raideur" course exercises solutions site:edu`
+- `"raideur" notes de cours démonstration université`
+- `"raideur" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"raideur" official documentation tutorial`
+- `"adaptativite" lecture notes open access university`
+- `"adaptativite" course exercises solutions site:edu`
+- `"adaptativite" notes de cours démonstration université`
+- `"adaptativite" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"adaptativite" official documentation tutorial`
+- `"classification" lecture notes open access university`
+- `"classification" course exercises solutions site:edu`
+- `"classification" notes de cours démonstration université`
+- `"classification" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"classification" official documentation tutorial`
+- `"formulations faibles" lecture notes open access university`
+- `"formulations faibles" course exercises solutions site:edu`
+- `"formulations faibles" notes de cours démonstration université`
+- `"formulations faibles" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"formulations faibles" official documentation tutorial`
+- `"energie" lecture notes open access university`
+- `"energie" course exercises solutions site:edu`
+- `"energie" notes de cours démonstration université`
+- `"energie" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"energie" official documentation tutorial`
+- `"poisson" lecture notes open access university`
+- `"poisson" course exercises solutions site:edu`
+- `"poisson" notes de cours démonstration université`
+- `"poisson" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"poisson" official documentation tutorial`
+- `"chaleur" lecture notes open access university`
+- `"chaleur" course exercises solutions site:edu`
+- `"chaleur" notes de cours démonstration université`
+- `"chaleur" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"chaleur" official documentation tutorial`
+- `"advection" lecture notes open access university`
+- `"advection" course exercises solutions site:edu`
+- `"advection" notes de cours démonstration université`
+- `"advection" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"advection" official documentation tutorial`
+- `"ondes" lecture notes open access university`
+- `"ondes" course exercises solutions site:edu`
+- `"ondes" notes de cours démonstration université`
+- `"ondes" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"ondes" official documentation tutorial`
+- `"burgers" lecture notes open access university`
+- `"burgers" course exercises solutions site:edu`
+- `"burgers" notes de cours démonstration université`
+- `"burgers" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"burgers" official documentation tutorial`
+- `"banach" lecture notes open access university`
+- `"banach" course exercises solutions site:edu`
+- `"banach" notes de cours démonstration université`
+- `"banach" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"banach" official documentation tutorial`
+- `"hilbert" lecture notes open access university`
+- `"hilbert" course exercises solutions site:edu`
+- `"hilbert" notes de cours démonstration université`
+- `"hilbert" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"hilbert" official documentation tutorial`
+- `"dualite" lecture notes open access university`
+- `"dualite" course exercises solutions site:edu`
+- `"dualite" notes de cours démonstration université`
+- `"dualite" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"dualite" official documentation tutorial`
+- `"distributions" lecture notes open access university`
+- `"distributions" course exercises solutions site:edu`
+- `"distributions" notes de cours démonstration université`
+- `"distributions" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"distributions" official documentation tutorial`
+- `"sobolev" lecture notes open access university`
+- `"sobolev" course exercises solutions site:edu`
+- `"sobolev" notes de cours démonstration université`
+- `"sobolev" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"sobolev" official documentation tutorial`
+- `"trace" lecture notes open access university`
+- `"trace" course exercises solutions site:edu`
+- `"trace" notes de cours démonstration université`
+- `"trace" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"trace" official documentation tutorial`
+- `"poincare" lecture notes open access university`
+- `"poincare" course exercises solutions site:edu`
+- `"poincare" notes de cours démonstration université`
+- `"poincare" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"poincare" official documentation tutorial`
+- `"lax milgram" lecture notes open access university`
+- `"lax milgram" course exercises solutions site:edu`
+- `"lax milgram" notes de cours démonstration université`
+- `"lax milgram" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"lax milgram" official documentation tutorial`
+- `"cea" lecture notes open access university`
+- `"cea" course exercises solutions site:edu`
+- `"cea" notes de cours démonstration université`
+- `"cea" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"cea" official documentation tutorial`
+- `"compacite" lecture notes open access university`
+- `"compacite" course exercises solutions site:edu`
+- `"compacite" notes de cours démonstration université`
+- `"compacite" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"compacite" official documentation tutorial`
+- `"semi groupes" lecture notes open access university`
+- `"semi groupes" course exercises solutions site:edu`
+- `"semi groupes" notes de cours démonstration université`
+- `"semi groupes" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"semi groupes" official documentation tutorial`
+- `"differences finies" lecture notes open access university`
+- `"differences finies" course exercises solutions site:edu`
+- `"differences finies" notes de cours démonstration université`
+- `"differences finies" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"differences finies" official documentation tutorial`
+- `"volumes finis" lecture notes open access university`
+- `"volumes finis" course exercises solutions site:edu`
+- `"volumes finis" notes de cours démonstration université`
+- `"volumes finis" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"volumes finis" official documentation tutorial`
+- `"elements finis" lecture notes open access university`
+- `"elements finis" course exercises solutions site:edu`
+- `"elements finis" notes de cours démonstration université`
+- `"elements finis" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"elements finis" official documentation tutorial`
+- `"spectral" lecture notes open access university`
+- `"spectral" course exercises solutions site:edu`
+- `"spectral" notes de cours démonstration université`
+- `"spectral" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"spectral" official documentation tutorial`
+- `"von neumann" lecture notes open access university`
+- `"von neumann" course exercises solutions site:edu`
+- `"von neumann" notes de cours démonstration université`
+- `"von neumann" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"von neumann" official documentation tutorial`
+- `"cfl" lecture notes open access university`
+- `"cfl" course exercises solutions site:edu`
+- `"cfl" notes de cours démonstration université`
+- `"cfl" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"cfl" official documentation tutorial`
+- `"convergence" lecture notes open access university`
+- `"convergence" course exercises solutions site:edu`
+- `"convergence" notes de cours démonstration université`
+- `"convergence" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"convergence" official documentation tutorial`
+- `"caracteristiques" lecture notes open access university`
+- `"caracteristiques" course exercises solutions site:edu`
+- `"caracteristiques" notes de cours démonstration université`
+- `"caracteristiques" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"caracteristiques" official documentation tutorial`
+- `"riemann" lecture notes open access university`
+- `"riemann" course exercises solutions site:edu`
+- `"riemann" notes de cours démonstration université`
+- `"riemann" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"riemann" official documentation tutorial`
+- `"rankine hugoniot" lecture notes open access university`
+- `"rankine hugoniot" course exercises solutions site:edu`
+- `"rankine hugoniot" notes de cours démonstration université`
+- `"rankine hugoniot" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"rankine hugoniot" official documentation tutorial`
+- `"entropie" lecture notes open access university`
+- `"entropie" course exercises solutions site:edu`
+- `"entropie" notes de cours démonstration université`
+- `"entropie" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"entropie" official documentation tutorial`
+- `"godunov" lecture notes open access university`
+- `"godunov" course exercises solutions site:edu`
+- `"godunov" notes de cours démonstration université`
+- `"godunov" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"godunov" official documentation tutorial`
+- `"tvd" lecture notes open access university`
+- `"tvd" course exercises solutions site:edu`
+- `"tvd" notes de cours démonstration université`
+- `"tvd" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"tvd" official documentation tutorial`
+- `"burgers" lecture notes open access university`
+- `"burgers" course exercises solutions site:edu`
+- `"burgers" notes de cours démonstration université`
+- `"burgers" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"burgers" official documentation tutorial`
+- `"chaleur" lecture notes open access university`
+- `"chaleur" course exercises solutions site:edu`
+- `"chaleur" notes de cours démonstration université`
+- `"chaleur" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"chaleur" official documentation tutorial`
+- `"advection" lecture notes open access university`
+- `"advection" course exercises solutions site:edu`
+- `"advection" notes de cours démonstration université`
+- `"advection" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"advection" official documentation tutorial`
+- `"advection diffusion" lecture notes open access university`
+- `"advection diffusion" course exercises solutions site:edu`
+- `"advection diffusion" notes de cours démonstration université`
+- `"advection diffusion" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"advection diffusion" official documentation tutorial`
+- `"burgers visqueuse" lecture notes open access university`
+- `"burgers visqueuse" course exercises solutions site:edu`
+- `"burgers visqueuse" notes de cours démonstration université`
+- `"burgers visqueuse" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"burgers visqueuse" official documentation tutorial`
+- `"burgers inviscide" lecture notes open access university`
+- `"burgers inviscide" course exercises solutions site:edu`
+- `"burgers inviscide" notes de cours démonstration université`
+- `"burgers inviscide" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"burgers inviscide" official documentation tutorial`
+- `"fondamentaux" lecture notes open access university`
+- `"fondamentaux" course exercises solutions site:edu`
+- `"fondamentaux" notes de cours démonstration université`
+- `"fondamentaux" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"fondamentaux" official documentation tutorial`
+- `"autograd" lecture notes open access university`
+- `"autograd" course exercises solutions site:edu`
+- `"autograd" notes de cours démonstration université`
+- `"autograd" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"autograd" official documentation tutorial`
+- `"collocation" lecture notes open access university`
+- `"collocation" course exercises solutions site:edu`
+- `"collocation" notes de cours démonstration université`
+- `"collocation" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"collocation" official documentation tutorial`
+- `"optimisation" lecture notes open access university`
+- `"optimisation" course exercises solutions site:edu`
+- `"optimisation" notes de cours démonstration université`
+- `"optimisation" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"optimisation" official documentation tutorial`
+- `"convergence" lecture notes open access university`
+- `"convergence" course exercises solutions site:edu`
+- `"convergence" notes de cours démonstration université`
+- `"convergence" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"convergence" official documentation tutorial`
+- `"residu erreur" lecture notes open access university`
+- `"residu erreur" course exercises solutions site:edu`
+- `"residu erreur" notes de cours démonstration université`
+- `"residu erreur" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"residu erreur" official documentation tutorial`
+- `"gradients" lecture notes open access university`
+- `"gradients" course exercises solutions site:edu`
+- `"gradients" notes de cours démonstration université`
+- `"gradients" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"gradients" official documentation tutorial`
+- `"temps long" lecture notes open access university`
+- `"temps long" course exercises solutions site:edu`
+- `"temps long" notes de cours démonstration université`
+- `"temps long" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"temps long" official documentation tutorial`
+- `"weak pinns" lecture notes open access university`
+- `"weak pinns" course exercises solutions site:edu`
+- `"weak pinns" notes de cours démonstration université`
+- `"weak pinns" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"weak pinns" official documentation tutorial`
+- `"deeponet" lecture notes open access university`
+- `"deeponet" course exercises solutions site:edu`
+- `"deeponet" notes de cours démonstration université`
+- `"deeponet" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"deeponet" official documentation tutorial`
+- `"fno" lecture notes open access university`
+- `"fno" course exercises solutions site:edu`
+- `"fno" notes de cours démonstration université`
+- `"fno" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"fno" official documentation tutorial`
+- `"neural operators" lecture notes open access university`
+- `"neural operators" course exercises solutions site:edu`
+- `"neural operators" notes de cours démonstration université`
+- `"neural operators" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"neural operators" official documentation tutorial`
+- `"hybrides" lecture notes open access university`
+- `"hybrides" course exercises solutions site:edu`
+- `"hybrides" notes de cours démonstration université`
+- `"hybrides" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"hybrides" official documentation tutorial`
+- `"inverse" lecture notes open access university`
+- `"inverse" course exercises solutions site:edu`
+- `"inverse" notes de cours démonstration université`
+- `"inverse" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"inverse" official documentation tutorial`
+- `"bayesien" lecture notes open access university`
+- `"bayesien" course exercises solutions site:edu`
+- `"bayesien" notes de cours démonstration université`
+- `"bayesien" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"bayesien" official documentation tutorial`
+- `"shallow water" lecture notes open access university`
+- `"shallow water" course exercises solutions site:edu`
+- `"shallow water" notes de cours démonstration université`
+- `"shallow water" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"shallow water" official documentation tutorial`
+- `"well balanced" lecture notes open access university`
+- `"well balanced" course exercises solutions site:edu`
+- `"well balanced" notes de cours démonstration université`
+- `"well balanced" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"well balanced" official documentation tutorial`
+- `"wet dry" lecture notes open access university`
+- `"wet dry" course exercises solutions site:edu`
+- `"wet dry" notes de cours démonstration université`
+- `"wet dry" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"wet dry" official documentation tutorial`
+- `"pluie infiltration" lecture notes open access university`
+- `"pluie infiltration" course exercises solutions site:edu`
+- `"pluie infiltration" notes de cours démonstration université`
+- `"pluie infiltration" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"pluie infiltration" official documentation tutorial`
+- `"manning" lecture notes open access university`
+- `"manning" course exercises solutions site:edu`
+- `"manning" notes de cours démonstration université`
+- `"manning" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"manning" official documentation tutorial`
+- `"flood" lecture notes open access university`
+- `"flood" course exercises solutions site:edu`
+- `"flood" notes de cours démonstration université`
+- `"flood" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"flood" official documentation tutorial`
+- `"assimilation" lecture notes open access university`
+- `"assimilation" course exercises solutions site:edu`
+- `"assimilation" notes de cours démonstration université`
+- `"assimilation" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"assimilation" official documentation tutorial`
+- `"dem" lecture notes open access university`
+- `"dem" course exercises solutions site:edu`
+- `"dem" notes de cours démonstration université`
+- `"dem" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"dem" official documentation tutorial`
+- `"plan experimental" lecture notes open access university`
+- `"plan experimental" course exercises solutions site:edu`
+- `"plan experimental" notes de cours démonstration université`
+- `"plan experimental" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"plan experimental" official documentation tutorial`
+- `"multiseeds" lecture notes open access university`
+- `"multiseeds" course exercises solutions site:edu`
+- `"multiseeds" notes de cours démonstration université`
+- `"multiseeds" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"multiseeds" official documentation tutorial`
+- `"bootstrap" lecture notes open access university`
+- `"bootstrap" course exercises solutions site:edu`
+- `"bootstrap" notes de cours démonstration université`
+- `"bootstrap" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"bootstrap" official documentation tutorial`
+- `"intervalles" lecture notes open access university`
+- `"intervalles" course exercises solutions site:edu`
+- `"intervalles" notes de cours démonstration université`
+- `"intervalles" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"intervalles" official documentation tutorial`
+- `"tests apparies" lecture notes open access university`
+- `"tests apparies" course exercises solutions site:edu`
+- `"tests apparies" notes de cours démonstration université`
+- `"tests apparies" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"tests apparies" official documentation tutorial`
+- `"effets" lecture notes open access university`
+- `"effets" course exercises solutions site:edu`
+- `"effets" notes de cours démonstration université`
+- `"effets" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"effets" official documentation tutorial`
+- `"multiplicite" lecture notes open access university`
+- `"multiplicite" course exercises solutions site:edu`
+- `"multiplicite" notes de cours démonstration université`
+- `"multiplicite" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"multiplicite" official documentation tutorial`
+- `"modeles mixtes" lecture notes open access university`
+- `"modeles mixtes" course exercises solutions site:edu`
+- `"modeles mixtes" notes de cours démonstration université`
+- `"modeles mixtes" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"modeles mixtes" official documentation tutorial`
+- `"numpy" lecture notes open access university`
+- `"numpy" course exercises solutions site:edu`
+- `"numpy" notes de cours démonstration université`
+- `"numpy" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"numpy" official documentation tutorial`
+- `"scipy" lecture notes open access university`
+- `"scipy" course exercises solutions site:edu`
+- `"scipy" notes de cours démonstration université`
+- `"scipy" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"scipy" official documentation tutorial`
+- `"matplotlib" lecture notes open access university`
+- `"matplotlib" course exercises solutions site:edu`
+- `"matplotlib" notes de cours démonstration université`
+- `"matplotlib" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"matplotlib" official documentation tutorial`
+- `"pandas" lecture notes open access university`
+- `"pandas" course exercises solutions site:edu`
+- `"pandas" notes de cours démonstration université`
+- `"pandas" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"pandas" official documentation tutorial`
+- `"pytorch" lecture notes open access university`
+- `"pytorch" course exercises solutions site:edu`
+- `"pytorch" notes de cours démonstration université`
+- `"pytorch" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"pytorch" official documentation tutorial`
+- `"jax" lecture notes open access university`
+- `"jax" course exercises solutions site:edu`
+- `"jax" notes de cours démonstration université`
+- `"jax" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"jax" official documentation tutorial`
+- `"tests" lecture notes open access university`
+- `"tests" course exercises solutions site:edu`
+- `"tests" notes de cours démonstration université`
+- `"tests" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"tests" official documentation tutorial`
+- `"yaml" lecture notes open access university`
+- `"yaml" course exercises solutions site:edu`
+- `"yaml" notes de cours démonstration université`
+- `"yaml" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"yaml" official documentation tutorial`
+- `"git" lecture notes open access university`
+- `"git" course exercises solutions site:edu`
+- `"git" notes de cours démonstration université`
+- `"git" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"git" official documentation tutorial`
+- `"profiling" lecture notes open access university`
+- `"profiling" course exercises solutions site:edu`
+- `"profiling" notes de cours démonstration université`
+- `"profiling" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"profiling" official documentation tutorial`
+- `"precision" lecture notes open access university`
+- `"precision" course exercises solutions site:edu`
+- `"precision" notes de cours démonstration université`
+- `"precision" filetype:pdf site:hal.science OR site:arxiv.org`
+- `"precision" official documentation tutorial`

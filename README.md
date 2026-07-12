@@ -90,11 +90,11 @@ Ces scores servent au tri pédagogique et ne prétendent pas mesurer une qualit�
 ## État du catalogue
 
 <!-- CATALOG_STATS_START -->
-- Ressources totales : 0
-- Vérifiées : 0
-- Téléchargées localement : 0
-- Liens seulement : 0
-- Licences incertaines : 0
+- Ressources totales : 112
+- Vérifiées : 48
+- Téléchargées localement : 10
+- Liens seulement : 22
+- Licences incertaines : 43
 - Liens cassés : 0
 <!-- CATALOG_STATS_END -->
 

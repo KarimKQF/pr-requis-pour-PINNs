@@ -1,0 +1,7 @@
+{
+  "date": "2026-07-12",
+  "command": "python -m pytest -q",
+  "passed": 10,
+  "failed": 0,
+  "summary": "10 tests réussis, 0 échec"
+}

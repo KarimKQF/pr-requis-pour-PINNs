@@ -1,2 +1,668 @@
-[]
-
+[
+  {
+    "name": "package=lme4",
+    "url": "https://cran.r-project.org/package=lme4",
+    "authors": "voir la page officielle",
+    "license": "unclear",
+    "objective": "Fitting Linear Mixed-Effects Models Using lme4",
+    "topic": [
+      "statistiques"
+    ],
+    "commit_sha_consulted": "",
+    "default_branch": "",
+    "date_checked": "2026-07-12",
+    "clone_command": "",
+    "priority": "optional",
+    "status": "non_github",
+    "description": "",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "AmeyaJagtap/Conservative_PINNs",
+    "url": "https://github.com/AmeyaJagtap/Conservative_PINNs",
+    "authors": "AmeyaJagtap",
+    "license": "MIT",
+    "objective": "Conservative_PINNs official implementation",
+    "topic": [
+      "pinns"
+    ],
+    "commit_sha_consulted": "815f2a567883f8ca6689635ff7b3175639f5b7a5",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/AmeyaJagtap/Conservative_PINNs.git",
+    "priority": "medium",
+    "status": "verified",
+    "description": "We propose a conservative physics-informed neural network (cPINN) on decompose domains for nonlinear conservation laws. The conservation property of cPINN is obtained by enforcing the flux continuity in the strong form along the sub-domain interfaces.",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "AmeyaJagtap/XPINNs",
+    "url": "https://github.com/AmeyaJagtap/XPINNs",
+    "authors": "AmeyaJagtap",
+    "license": "MIT",
+    "objective": "XPINNs: Extended Physics-Informed Neural Networks official implementation",
+    "topic": [
+      "pinns"
+    ],
+    "commit_sha_consulted": "6202299d2c956f667166ce48944496bfd1097644",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/AmeyaJagtap/XPINNs.git",
+    "priority": "medium",
+    "status": "verified",
+    "description": "Extended Physics-Informed Neural Networks (XPINNs): A Generalized Space-Time Domain Decomposition Based Deep Learning Framework for Nonlinear Partial Differential Equations",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "PredictiveIntelligenceLab/GradientPathologiesPINNs",
+    "url": "https://github.com/PredictiveIntelligenceLab/GradientPathologiesPINNs",
+    "authors": "PredictiveIntelligenceLab",
+    "license": "unclear",
+    "objective": "Understanding and mitigating gradient pathologies in physics-informed neural networks",
+    "topic": [
+      "pinns"
+    ],
+    "commit_sha_consulted": "93e752b0e3b541818d5cca49b681f4957bc36808",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/PredictiveIntelligenceLab/GradientPathologiesPINNs.git",
+    "priority": "essential",
+    "status": "verified",
+    "description": "",
+    "local_clone_path": "local_library/code_archives/GradientPathologiesPINNs",
+    "local_clone_sha": "93e752b0e3b541818d5cca49b681f4957bc36808"
+  },
+  {
+    "name": "PredictiveIntelligenceLab/PINNsNTK",
+    "url": "https://github.com/PredictiveIntelligenceLab/PINNsNTK",
+    "authors": "PredictiveIntelligenceLab",
+    "license": "unclear",
+    "objective": "When and why PINNs fail to train: A neural tangent kernel perspective",
+    "topic": [
+      "pinns"
+    ],
+    "commit_sha_consulted": "4633de244cde6caab5b5c8120560aa086c2d4cd1",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/PredictiveIntelligenceLab/PINNsNTK.git",
+    "priority": "high",
+    "status": "verified",
+    "description": "",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "PredictiveIntelligenceLab/jaxpi",
+    "url": "https://github.com/PredictiveIntelligenceLab/jaxpi",
+    "authors": "PredictiveIntelligenceLab",
+    "license": "NOASSERTION",
+    "objective": "Respecting causality is all you need for training physics-informed neural networks; An Expert's Guide to Training Physics-informed Neural Networks",
+    "topic": [
+      "pinns"
+    ],
+    "commit_sha_consulted": "f944a0cd03c7f35a239955505d83bbdc5a07f831",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/PredictiveIntelligenceLab/jaxpi.git",
+    "priority": "essential",
+    "status": "verified",
+    "description": "",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "TUDelft-MUDE/book",
+    "url": "https://github.com/TUDelft-MUDE/book",
+    "authors": "TUDelft-MUDE",
+    "license": "CC-BY-4.0",
+    "objective": "Numerical Methods for Partial Differential Equations",
+    "topic": [
+      "analyse_numerique"
+    ],
+    "commit_sha_consulted": "d0a2dfa6ad781311268bed7dc6665829fcdc380e",
+    "default_branch": "2026-draft",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/TUDelft-MUDE/book.git",
+    "priority": "medium",
+    "status": "verified",
+    "description": "Source files for textbook",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "a1k12/characterizing-pinns-failure-modes",
+    "url": "https://github.com/a1k12/characterizing-pinns-failure-modes",
+    "authors": "a1k12",
+    "license": "NOASSERTION",
+    "objective": "Characterizing possible failure modes in physics-informed neural networks",
+    "topic": [
+      "pinns"
+    ],
+    "commit_sha_consulted": "4390d09c507c117a37e621ab1b785a43f0c32f57",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/a1k12/characterizing-pinns-failure-modes.git",
+    "priority": "essential",
+    "status": "verified",
+    "description": "Characterizing possible failure modes in physics-informed neural networks.",
+    "local_clone_path": "local_library/code_archives/characterizing-pinns-failure-modes",
+    "local_clone_sha": "4390d09c507c117a37e621ab1b785a43f0c32f57"
+  },
+  {
+    "name": "clawpack/fvmhp_materials",
+    "url": "https://github.com/clawpack/fvmhp_materials",
+    "authors": "clawpack",
+    "license": "CC-BY-4.0",
+    "objective": "Finite Volume Methods for Hyperbolic Problems: 2023 Lecture Materials",
+    "topic": [
+      "lois_conservation"
+    ],
+    "commit_sha_consulted": "8d00bb1fdb6611ea48dda45f10d142acbb6f5404",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/clawpack/fvmhp_materials.git",
+    "priority": "essential",
+    "status": "verified",
+    "description": "Some materials to accompany the text book Finite Volume Methods for Hyperbolic Problems by RJ LeVeque",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "clawpack/riemann_book",
+    "url": "https://github.com/clawpack/riemann_book",
+    "authors": "clawpack",
+    "license": "BSD-3-Clause",
+    "objective": "Riemann Problems and Jupyter Solutions: Theory and Approximate Solvers for Hyperbolic PDEs",
+    "topic": [
+      "saint_venant_flood"
+    ],
+    "commit_sha_consulted": "5b171f11fd7a3e810ee7a74a4d9f2dff01d65a6e",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/clawpack/riemann_book.git",
+    "priority": "high",
+    "status": "verified",
+    "description": "An interactive book about the Riemann problem for hyperbolic PDEs, using Jupyter notebooks.",
+    "local_clone_path": "local_library/code_archives/riemann_book",
+    "local_clone_sha": "5b171f11fd7a3e810ee7a74a4d9f2dff01d65a6e"
+  },
+  {
+    "name": "cloudtostreet/Sen1Floods11",
+    "url": "https://github.com/cloudtostreet/Sen1Floods11",
+    "authors": "cloudtostreet",
+    "license": "unclear",
+    "objective": "Sen1Floods11: A Georeferenced Dataset to Train and Test Deep Learning Flood Algorithms for Sentinel-1",
+    "topic": [
+      "saint_venant_flood"
+    ],
+    "commit_sha_consulted": "b9e460dabe70230111a3c3d36cd0c5ce03606ee9",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/cloudtostreet/Sen1Floods11.git",
+    "priority": "medium",
+    "status": "verified",
+    "description": "",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "github/docs",
+    "url": "https://github.com/github/docs",
+    "authors": "github",
+    "license": "CC-BY-4.0",
+    "objective": "GitHub Docs",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "f19a0135b2fe88a1ca17efbadb1d2bf14eb332b4",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/github/docs.git",
+    "priority": "optional",
+    "status": "verified",
+    "description": "The open-source repo for docs.github.com",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "hplgit/fdm-book",
+    "url": "https://github.com/hplgit/fdm-book",
+    "authors": "hplgit",
+    "license": "unclear",
+    "objective": "Finite Difference Computing with PDEs: A Modern Software Approach",
+    "topic": [
+      "chaleur_advection_burgers"
+    ],
+    "commit_sha_consulted": "39278301a32c4b3e1ed79c89711f0c3015a5dff9",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/hplgit/fdm-book.git",
+    "priority": "essential",
+    "status": "verified",
+    "description": "Resources for \"The Craft of Finite Difference Computing with Partial Differential Equations\" by H. P. Langtangen",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "hplgit/fenics-tutorial",
+    "url": "https://github.com/hplgit/fenics-tutorial",
+    "authors": "hplgit",
+    "license": "unclear",
+    "objective": "Solving PDEs in Python: The FEniCS Tutorial I",
+    "topic": [
+      "analyse_numerique"
+    ],
+    "commit_sha_consulted": "bf8120cb448f244df18871ee305f4b9c463896cf",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/hplgit/fenics-tutorial.git",
+    "priority": "medium",
+    "status": "verified",
+    "description": "Source files and published documents for the FEniCS tutorial.",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "jax-ml/jax",
+    "url": "https://github.com/jax-ml/jax",
+    "authors": "jax-ml",
+    "license": "Apache-2.0",
+    "objective": "JAX: The Sharp Bits",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "6d9a2a2a2fc6a586404ee29ea665bc5b2adfa13f",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/jax-ml/jax.git",
+    "priority": "optional",
+    "status": "verified",
+    "description": "Composable transformations of Python+NumPy programs: differentiate, vectorize, JIT to GPU/TPU, and more",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "lu-group/pinn-sampling",
+    "url": "https://github.com/lu-group/pinn-sampling",
+    "authors": "lu-group",
+    "license": "Apache-2.0",
+    "objective": "A comprehensive study of non-adaptive and residual-based adaptive sampling for physics-informed neural networks",
+    "topic": [
+      "pinns"
+    ],
+    "commit_sha_consulted": "c20433036c3eaec21758384e1710e15024745d95",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/lu-group/pinn-sampling.git",
+    "priority": "high",
+    "status": "verified",
+    "description": "A comprehensive study of non-adaptive and residual-based adaptive sampling for physics-informed neural networks",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "lululxvi/deepxde",
+    "url": "https://github.com/lululxvi/deepxde",
+    "authors": "lululxvi",
+    "license": "LGPL-2.1",
+    "objective": "DeepXDE official repository; DeepXDE: A deep learning library for solving differential equations; Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators",
+    "topic": [
+      "pinns",
+      "scientific_machine_learning"
+    ],
+    "commit_sha_consulted": "0ffcbed84c38146a61650b92a094dd855a14d1f4",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/lululxvi/deepxde.git",
+    "priority": "medium",
+    "status": "verified",
+    "description": "A library for scientific machine learning and physics-informed learning",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "matplotlib/matplotlib",
+    "url": "https://github.com/matplotlib/matplotlib",
+    "authors": "matplotlib",
+    "license": "unclear",
+    "objective": "Matplotlib User Guide, Tutorials and Examples",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "bde111fb4ee0023852b48d48f14436647400663d",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/matplotlib/matplotlib.git",
+    "priority": "optional",
+    "status": "verified",
+    "description": "matplotlib: plotting with Python",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "maziarraissi/PINNs",
+    "url": "https://github.com/maziarraissi/PINNs",
+    "authors": "maziarraissi",
+    "license": "MIT",
+    "objective": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations; PINNs: Physics Informed Deep Learning official code",
+    "topic": [
+      "pinns"
+    ],
+    "commit_sha_consulted": "932f50a2d8ef4e80d1456bbae6887a73ff5166ef",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/maziarraissi/PINNs.git",
+    "priority": "essential",
+    "status": "verified",
+    "description": "Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations",
+    "local_clone_path": "local_library/code_archives/PINNs",
+    "local_clone_sha": "932f50a2d8ef4e80d1456bbae6887a73ff5166ef"
+  },
+  {
+    "name": "neuraloperator/neuraloperator",
+    "url": "https://github.com/neuraloperator/neuraloperator",
+    "authors": "neuraloperator",
+    "license": "MIT",
+    "objective": "Fourier Neural Operator for Parametric Partial Differential Equations; Neural Operator: Learning Maps Between Function Spaces With Applications to PDEs",
+    "topic": [
+      "scientific_machine_learning"
+    ],
+    "commit_sha_consulted": "86a8bc7812a31b42c4f7895693cf4ac11521c066",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/neuraloperator/neuraloperator.git",
+    "priority": "high",
+    "status": "verified",
+    "description": "Learning in infinite dimension with neural operators.",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "neuraloperator/physics_informed",
+    "url": "https://github.com/neuraloperator/physics_informed",
+    "authors": "neuraloperator",
+    "license": "Apache-2.0",
+    "objective": "Physics-Informed Neural Operator for Learning Partial Differential Equations",
+    "topic": [
+      "scientific_machine_learning"
+    ],
+    "commit_sha_consulted": "3b6bc307c63c64057d0496753bf1af5f44ac5108",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/neuraloperator/physics_informed.git",
+    "priority": "optional",
+    "status": "verified",
+    "description": "",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "numpy/numpy",
+    "url": "https://github.com/numpy/numpy",
+    "authors": "numpy",
+    "license": "NOASSERTION",
+    "objective": "NumPy User Guide and API Reference",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "53bdac5873332327766a438f9b5f02a90e8414db",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/numpy/numpy.git",
+    "priority": "medium",
+    "status": "verified",
+    "description": "The fundamental package for scientific computing with Python.",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "pandas-dev/pandas",
+    "url": "https://github.com/pandas-dev/pandas",
+    "authors": "pandas-dev",
+    "license": "BSD-3-Clause",
+    "objective": "pandas User Guide",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "04cfa69fc2368d1f56eaa216148241ca9d9f25f1",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/pandas-dev/pandas.git",
+    "priority": "optional",
+    "status": "verified",
+    "description": "Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "progit/progit2",
+    "url": "https://github.com/progit/progit2",
+    "authors": "progit",
+    "license": "NOASSERTION",
+    "objective": "Pro Git, Second Edition",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "a013e3230a1207cfa5ae94d28ba7d2021063c337",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/progit/progit2.git",
+    "priority": "optional",
+    "status": "verified",
+    "description": "Pro Git 2nd Edition",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "pytest-dev/pytest",
+    "url": "https://github.com/pytest-dev/pytest",
+    "authors": "pytest-dev",
+    "license": "MIT",
+    "objective": "pytest Documentation",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "efc013416e45d9162dc00dca9e4a83e1ef1c4089",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/pytest-dev/pytest.git",
+    "priority": "medium",
+    "status": "verified",
+    "description": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "python/cpython",
+    "url": "https://github.com/python/cpython",
+    "authors": "python",
+    "license": "NOASSERTION",
+    "objective": "Python Documentation: Logging, Profiling, Virtual Environments and Floating-Point Arithmetic",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "dd2faeb33d5fa0d2635b91ece6eaebd34c61408c",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/python/cpython.git",
+    "priority": "optional",
+    "status": "verified",
+    "description": "The Python programming language",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "pytorch/docs",
+    "url": "https://github.com/pytorch/docs",
+    "authors": "pytorch",
+    "license": "BSD-3-Clause",
+    "objective": "Automatic differentiation package — torch.autograd",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "08621f14b809e6c43b6092168a33b2ed9819f7f8",
+    "default_branch": "site",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/pytorch/docs.git",
+    "priority": "high",
+    "status": "verified",
+    "description": "This repository is automatically generated to contain the website source for the PyTorch documentation at https//pytorch.org/docs.",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "pytorch/pytorch",
+    "url": "https://github.com/pytorch/pytorch",
+    "authors": "pytorch",
+    "license": "NOASSERTION",
+    "objective": "PyTorch Reproducibility Notes; torch.optim — optimization algorithms including Adam and L-BFGS",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "62cdf554bccef899229e33992a77280d5695bcff",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/pytorch/pytorch.git",
+    "priority": "high",
+    "status": "verified",
+    "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "scikit-learn/scikit-learn",
+    "url": "https://github.com/scikit-learn/scikit-learn",
+    "authors": "scikit-learn",
+    "license": "BSD-3-Clause",
+    "objective": "TimeSeriesSplit: Time-Aware Cross-Validation",
+    "topic": [
+      "statistiques"
+    ],
+    "commit_sha_consulted": "0885712e436b07cd04d60e955101aaf6a8cbb709",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/scikit-learn/scikit-learn.git",
+    "priority": "optional",
+    "status": "verified",
+    "description": "scikit-learn: machine learning in Python",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "scipy/scipy",
+    "url": "https://github.com/scipy/scipy",
+    "authors": "scipy",
+    "license": "BSD-3-Clause",
+    "objective": "SciPy Statistical Functions: Bootstrap, Correlation and Hypothesis Tests",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "e437f54fd660d4ed2da10d7f82ed84b8cfaec051",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/scipy/scipy.git",
+    "priority": "medium",
+    "status": "verified",
+    "description": "SciPy library main repository",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "tancik/fourier-feature-networks",
+    "url": "https://github.com/tancik/fourier-feature-networks",
+    "authors": "tancik",
+    "license": "MIT",
+    "objective": "Fourier Features Let Networks Learn High Frequency Functions in Low Dimensional Domains",
+    "topic": [
+      "pinns"
+    ],
+    "commit_sha_consulted": "9c110c31ce3794222fff408ac27bbf74d8fe8993",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/tancik/fourier-feature-networks.git",
+    "priority": "optional",
+    "status": "verified",
+    "description": "Fourier Features Let Networks Learn High Frequency Functions in Low Dimensional Domains",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "vsitzmann/siren",
+    "url": "https://github.com/vsitzmann/siren",
+    "authors": "vsitzmann",
+    "license": "MIT",
+    "objective": "Implicit Neural Representations with Periodic Activation Functions",
+    "topic": [
+      "pinns"
+    ],
+    "commit_sha_consulted": "4df34baee3f0f9c8f351630992c1fe1f69114b5f",
+    "default_branch": "master",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/vsitzmann/siren.git",
+    "priority": "optional",
+    "status": "verified",
+    "description": "Official implementation of \"Implicit Neural Representations with Periodic Activation Functions\"",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "yaml/pyyaml",
+    "url": "https://github.com/yaml/pyyaml",
+    "authors": "yaml",
+    "license": "MIT",
+    "objective": "PyYAML Documentation",
+    "topic": [
+      "programmation"
+    ],
+    "commit_sha_consulted": "34a9bf82357f4952d8f194a5a31f1c39743652d0",
+    "default_branch": "main",
+    "date_checked": "2026-07-12",
+    "clone_command": "git clone --depth 1 https://github.com/yaml/pyyaml.git",
+    "priority": "optional",
+    "status": "verified",
+    "description": "Canonical source repository for PyYAML",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "fullswof-2d",
+    "url": "https://sourcesup.renater.fr/projects/fullswof-2d",
+    "authors": "voir la page officielle",
+    "license": "unclear",
+    "objective": "FullSWOF: Full Shallow-Water Equations for Overland Flow",
+    "topic": [
+      "saint_venant_flood"
+    ],
+    "commit_sha_consulted": "",
+    "default_branch": "",
+    "date_checked": "2026-07-12",
+    "clone_command": "",
+    "priority": "high",
+    "status": "non_github",
+    "description": "",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  },
+  {
+    "name": "swashes",
+    "url": "https://sourcesup.renater.fr/projects/swashes",
+    "authors": "voir la page officielle",
+    "license": "unclear",
+    "objective": "SWASHES: Shallow Water Analytic Solutions for Hydraulic and Environmental Studies",
+    "topic": [
+      "saint_venant_flood"
+    ],
+    "commit_sha_consulted": "",
+    "default_branch": "",
+    "date_checked": "2026-07-12",
+    "clone_command": "",
+    "priority": "high",
+    "status": "non_github",
+    "description": "",
+    "local_clone_path": "",
+    "local_clone_sha": ""
+  }
+]
